@@ -12,7 +12,7 @@ for (let hour = 0; hour < 24; hour++) {
 
   let row = "<tr><th>" + label + "</th>";
   for (let day = 0; day < 7; day++) {
-    row += `<td data-day="${day}" data-hour="${hour}"></td>`;
+    row += `<td class="wrap-text" data-day="${day}" data-hour="${hour}"></td>`;
   }
   row += "</tr>";
 

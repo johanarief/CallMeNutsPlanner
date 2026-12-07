@@ -1,0 +1,16 @@
+/* Table shares width equally*/
+table { 
+    border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%; 
+}
+
+/* Style the table header; data borders */
+th, td { border-bottom: 1px solid #ddd; padding: 8px; }
+
+
+
+
+.wrap-text {
+  overflow-wrap: break-word;
+}
