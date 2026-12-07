@@ -9,9 +9,31 @@
   <button onclick="showTab('todo')">To-do</button>
   <button onclick="showTab('subjects')">Subjects</button>
 
-  <section id="blocks"><h2>Time Blocks</h2></section>
-  <section id="todo" hidden><h2>To-do</h2></section>
-  <section id="subjects" hidden><h2>Subjects</h2></section>
+  <section id="blocks">
+    <h2>Time Blocks</h2>
+
+    <table id="schedule">
+        <tr>
+            <th></th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+            <th>Saturday</th>
+            <th>Sunday</th>
+        </tr>
+    </table>
+
+
+
+  </section>
+  <section id="todo" hidden>
+    <h2>To-do</h2>
+  </section>
+  <section id="subjects" hidden>
+    <h2>Subjects</h2>
+  </section>
 
   <script src="app.js"></script>
 </body>
